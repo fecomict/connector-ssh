@@ -35,8 +35,8 @@
     <properties>
         <connectorPackage>com.evolveum.polygon.connector.ssh</connectorPackage>
         <connectorClass>SshConnector</connectorClass>
-        <project.source.version>21</project.source.version>
-        <maven.compiler.release>21</maven.compiler.release>
+        <project.source.version>25</project.source.version>
+        <maven.compiler.release>25</maven.compiler.release>
     </properties>
 
     <repositories>
